@@ -2,7 +2,7 @@
   "name": "hello",
   "version": "0.1.0",
   "bin": {
-    "hello": "bin/hello.js"
+    "hello": "bin/ecs-scaling.js"
   },
   "scripts": {
     "build": "tsc",
